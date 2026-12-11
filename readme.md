@@ -95,6 +95,7 @@ Integrations with popular Laravel packages or core features:
 - [cheesegrits/filament-google-maps](https://github.com/cheesegrits/filament-google-maps) - A collection of Fields and Widgets to work with Google Maps.
 - [aymanalhattami/filament-page-with-sidebar](https://github.com/aymanalhattami/filament-page-with-sidebar) - A sidebar for Filament Pages supporting RTL and LTR.
 - [pxlrbt/filament-environment-indicator](https://github.com/pxlrbt/filament-environment-indicator) - Never confuse your tabs with different Filament environments again. 
+- [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) - Confirm delete, export, bulk and custom actions with a one-time code sent by mail or SMS.
 
 ## Fields
 
