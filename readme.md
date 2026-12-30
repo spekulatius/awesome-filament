@@ -115,6 +115,7 @@ Integrations with popular Laravel packages or core features:
 - [savannabits/filament-signature-pad](https://github.com/savannabits/filament-signature-pad) - A signature pad field.
 - [creagia/filament-code-field](https://github.com/creagia/filament-code-field) - A CodeMirror powered code field for the Filamentphp admin panel and form builder.
 - [lucasgiovanny/filament-multiselect-two-sides](https://github.com/lucasgiovanny/filament-multiselect-two-sides) - A multiselect field with two sides.
+- [founden-bot/filament-image-annotation](https://github.com/founden-bot/filament-image-annotation) - Client-side image annotation, cropping, numbered steps, and pixel-destroying redaction field for Filament forms.
 
 ## Charts
 
